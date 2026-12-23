@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>AI Mastermind Hub DE — Ehrliche KI-Tarife, Limits &amp; Praxisberichte</title>
+    <link>https://aikitbase.com/de/</link>
+    <description>Verifizierte Anbieterpreise in USD, reale Free-Tier-Grenzen, kommerzielle Lizenzregeln und Praxis-Workflows ohne KI-Märchen.</description>
+    <item>
+      <title>Cursor — Cursor Preise, Limits &amp; Alternativen</title>
+      <link>https://aikitbase.com/de/tools/cursor-ai/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/cursor-ai/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>KI-Code-Editor auf VS-Code-Basis für dateiübergreifende Änderungen am echten Projekt — Im Detail entscheidet die Struktur: Wer ohne Architektur vage Prompts abfeuert, bekommt schnell Code, der an drei anderen Stellen klemmt.
+
+In der Praxis überzeugt Cursor bei klaren Vorgaben: Es indiziert das Repository, ändert verknüpfte Dateien gemeinsam und hilft bei Terminal-Fehlern. Offizielle Tarife laufen in USD.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_cursor-ai.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Claude (Anthropic) — Claude Preise, Limits &amp; Alternativen</title>
+      <link>https://aikitbase.com/de/tools/claude-workspace/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/claude-workspace/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>200K-Kontext für lange Verträge, PDFs und Artifacts statt flacher Standardtexte — In der Praxis merkt man den Unterschied vor allem bei langen Unterlagen: Verträge, Lastenhefte und strukturierte Entwürfe bleiben im 200K-Kontext sauber greifbar.
+
+Wichtig bei den Kosten: Ein Pro-Abo ($20/Monat) gilt für claude.ai und Claude Code; automatisierte API-Aufrufe in Make oder n8n laufen getrennt über platform.claude.com.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_claude-workspace.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Perplexity AI — Perplexity KI Preise &amp; Alternativen</title>
+      <link>https://aikitbase.com/de/tools/perplexity-research/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/perplexity-research/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>KI-Antwortmaschine mit direkten Quellenlinks zum Nachprüfen vor der Übernahme — Ungeprüfte Chat-Antworten aus dem Modellgedächtnis sind der schnellste Weg zu falschen Zahlen. Perplexity durchsucht aktuelle Seiten und hängt direkt klickbare Belege an.
+
+Für Alltagssuchen reicht Free ($0) oft aus; wer Deep Research regelmäßig nutzt, braucht meist Pro ($20/Monat).</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_perplexity-research.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Gamma — Gamma Preise, Credits &amp; Export-Regeln</title>
+      <link>https://aikitbase.com/de/tools/gamma-slides/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/gamma-slides/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Strukturierte Folienentwürfe aus Notizen mit bearbeitbarem PPTX- und PDF-Export — Im Detail: Gamma nimmt einem nicht das Denken ab, aber die Erstformatierung aus Stichpunkten geht schneller als auf einer leeren PowerPoint-Folie.
+
+Wichtiger Haken beim Free-Tarif: Die 400 Start-Credits gibt es nur einmalig (keine monatliche Auffüllung), und erst Plus ($12/Monat bzw. $9 jährlich) entfernt das Gamma-Badge.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_gamma-slides.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>ElevenLabs — ElevenLabs Preise, Credits &amp; Lizenzregeln</title>
+      <link>https://aikitbase.com/de/tools/elevenlabs-voice/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/elevenlabs-voice/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Natürliche KI-Stimmen &amp; Video-Dubbing – im Free-Tarif nur nicht-kommerziell — Ein klassischer Anfängerfehler bei YouTube-Automatisierung: Im kostenlosen Tarif (10.000 Credits/Monat) ist jede kommerzielle Nutzung ausgeschlossen.
+
+Kommerzielle Rechte starten erst bei Starter ($6/Monat für rund 30 Minuten Sprache bei ~1 Credit pro Zeichen). Über die REST-API lässt sich die Vertonung sauber in eigene Video-Skripte einbinden.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_elevenlabs-voice.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>HeyGen — HeyGen Preise, Credits &amp; Wasserzeichen-Regeln</title>
+      <link>https://aikitbase.com/de/tools/heygen-avatars/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/heygen-avatars/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>KI-Video-Intros &amp; Übersetzung – statt teure Credits für ganze Sprecher-Minuten zu verbrennen — In der Praxis verschenken viele Credits dadurch, dass sie einen Avatar 60 Sekunden lang reden lassen, obwohl Zuschauer echte Software auf dem Bildschirm sehen wollen.
+
+Deutlich sinnvoller: kurze 3–4-Sekunden-Intros vor Screencasts. Free bietet bis zu 3 Clips/Monat mit Wasserzeichen (max. 1 Min.); 1080p ohne Zeichen startet ab Creator ($29/Monat).</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_heygen-avatars.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Midjourney &amp; Flux (Black Forest Labs) — Midjourney vs Flux Preise &amp; Lizenzen</title>
+      <link>https://aikitbase.com/de/tools/midjourney-flux/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/midjourney-flux/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Zwei getrennte Bild-Engines mit sehr unterschiedlichen Lizenz- und Datenschutzregeln — Midjourney und Flux werden oft in einen Topf geworfen – dabei unterscheiden sich Preise und Lizenzen deutlich. Midjourney startet ohne dauerhaften Free-Tarif bei $10/Monat; erst Pro ($60/Monat) bietet Stealth Mode und gilt ab &gt;$1 Mio. Jahresumsatz als Pflicht.
+
+Bei Black Forest Labs ist Flux.1 [schnell] unter Apache 2.0 kommerziell frei, während die Gewichte von Flux.1 [dev] ohne BFL-Lizenz nur nicht-kommerziell gedacht sind.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_midjourney-flux.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Notion &amp; Notion AI — Notion &amp; Notion AI Preise aktuell</title>
+      <link>https://aikitbase.com/de/tools/notion-ai-brain/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/notion-ai-brain/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Relationale Team-Datenbanken – volle KI-Funktionen sitzen heute direkt im Business-Tarif — Viele ältere Anleitungen verwechseln das alte Preismodell: Volles Notion AI ist kein kleines Extra mehr auf Plus, sondern direkt in Business ($24/Nutzer/Monat bzw. $20 jährlich) gebündelt.
+
+In Free und Plus gibt es lediglich ein kleines Testkontingent, und autonome Custom Agents verbrauchen nach der Testphase eigene Credits (~$10 je 1.000 Credits). Dank Markdown- und CSV-Export bleiben Daten portabel.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_notion-ai-brain.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jasper — Jasper Aktuelle Preise &amp; Einsatzbereich</title>
+      <link>https://aikitbase.com/de/tools/jasper-copy/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/jasper-copy/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Marketing-Plattform für Brand-Voice-Regeln – mit Blick auf den aktuellen $69-Einstieg — Ohne veraltete Preislisten: Den alten $39-Tarif gibt es nicht mehr; Jasper startet heute bei Pro ($69/Monat bzw. $59 jährlich, 7 Tage Test mit Zahlungsart) sowie Business nach Jahresangebot.
+
+Für Einzelautoren lohnt sich der Aufpreis gegenüber reinen Modell-Abos meist kaum – interessant wird es primär bei Teams mit verbindlichen Markenprofilen.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_jasper-copy.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Make — Make.com Preise, Credits &amp; reale Limits</title>
+      <link>https://aikitbase.com/de/tools/make-automation/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/de/tools/make-automation/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Visueller Baukasten für Webhooks, HTTP &amp; LLM-APIs – mit eigenem API-Key statt Chat-Abo — Hier steckt oft die größte Naivität bei Automatisierungen: Ein paar bunte Kästen zusammenzuklicken reicht nicht, sobald doppelte Webhooks oder unstrukturierte KI-Antworten ins CRM laufen.
+
+Und beim Budget vergessen viele zwei Punkte: Ein normales Chat-Abo funktioniert in Make-Modulen nicht (Sie brauchen einen separaten LLM-API-Key), und im Free-Tarif ($0) laufen maximal 2 aktive Szenarien.</description>
+      <media:content url="https://aikitbase.com/assets/pins/de_make-automation.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>

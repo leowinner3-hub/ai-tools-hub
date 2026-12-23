@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>AI Mastermind Hub FR — Tarifs Réels d'Outils IA, Limites &amp; Pratique</title>
+    <link>https://aikitbase.com/fr/</link>
+    <description>Grilles tarifaires officielles en USD, plafonds gratuits, droits commerciaux et méthodes concrètes sans promesses creuses.</description>
+    <item>
+      <title>Cursor — Tarifs réels et alternatives à Cursor</title>
+      <link>https://aikitbase.com/fr/tools/cursor-ai/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/cursor-ai/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Éditeur basé sur VS Code avec agent multi-fichiers pour travailler sur un vrai dépôt — La différence se joue sur l'architecture : sans structure claire, on obtient vite du code bancal d'un fichier à l'autre.
+
+Sur le terrain, Cursor reste utile dès qu'on garde la main sur le dépôt : il l'indexe, modifie plusieurs modules liés et lit les erreurs du terminal. Abonnements facturés en USD.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_cursor-ai.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Claude (Anthropic) — Tarifs officiels et alternatives à Claude</title>
+      <link>https://aikitbase.com/fr/tools/claude-workspace/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/claude-workspace/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Espace 200K tokens pour contrats, PDF denses et Artifacts sans verbiage — Sur le terrain, on sent surtout l'écart quand il faut digérer un gros contrat ou un cahier des charges : la fenêtre 200K et le volet Artifacts évitent de perdre des détails.
+
+Point important sur la facture : l'abonnement Pro ($20/mois) couvre l'interface et Claude Code, tandis que l'API pour automatisations est facturée séparément au million de tokens.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_claude-workspace.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Perplexity AI — Tarifs officiels et alternatives à Perplexity</title>
+      <link>https://aikitbase.com/fr/tools/perplexity-research/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/perplexity-research/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Moteur de réponse en direct avec sources cliquables pour vérifier chaque chiffre — L'erreur classique avec les chatbots est de recopier des données sorties de mémoire sans vérifier. Perplexity interroge le web en direct et place des liens numérotés à ouvrir tout de suite.
+
+L'offre gratuite suffit pour des vérifications ponctuelles ; Pro ($20/mois) élargit Deep Research et donne le choix manuel des modèles.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_perplexity-research.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Gamma — Tarifs et limites réels de Gamma</title>
+      <link>https://aikitbase.com/fr/tools/gamma-slides/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/gamma-slides/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Mise en page structurée de présentations depuis vos notes avec export PPTX/PDF — En pratique, Gamma ne remplace pas la réflexion commerciale, mais évite des heures de mise en forme manuelle en transformant un plan brut en cartes lisibles.
+
+Attention au piège du gratuit : les 400 crédits de départ ne se renouvellent pas chaque mois et gardent la mention Gamma tant que vous restez hors de l'offre Plus ($12/mois ou $9 annuel).</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_gamma-slides.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>ElevenLabs — Tarifs et licences officiels d'ElevenLabs</title>
+      <link>https://aikitbase.com/fr/tools/elevenlabs-voice/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/elevenlabs-voice/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Synthèse vocale réaliste et doublage — attention, le gratuit exclut le commercial — Erreur classique sur YouTube : monter des vidéos monétisées avec le palier Free ($0), alors que la licence gratuite interdit explicitement l'usage commercial.
+
+Les droits commerciaux commencent à Starter ($6/mois pour environ 30 minutes d'audio à ~1 crédit par caractère), avec une API REST propre pour automatiser le rendu.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_elevenlabs-voice.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>HeyGen — Tarifs et limites réels de HeyGen</title>
+      <link>https://aikitbase.com/fr/tools/heygen-avatars/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/heygen-avatars/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Avatars modulaires et doublage vidéo — sans brûler ses crédits sur toute la durée — Erreur classique : générer toute une minute d'avatar qui parle alors que les gens veulent voir le vrai logiciel à l'écran.
+
+En pratique, mieux vaut limiter l'avatar à une accroche modulaire de 3–4 secondes devant une capture d'écran. Free donne 3 vidéos/mois d'1 minute avec filigrane ; le 1080p sans filigrane commence à Creator ($29/mois).</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_heygen-avatars.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Midjourney &amp; Flux (Black Forest Labs) — Midjourney vs Flux : tarifs et licences</title>
+      <link>https://aikitbase.com/fr/tools/midjourney-flux/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/midjourney-flux/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Deux moteurs d'images distincts aux règles commerciales et de confidentialité bien précises — On confond souvent Midjourney et Flux alors que leurs licences divergent franchement. Midjourney démarre à $10/mois sans palier gratuit fixe, publie les créations Basic/Standard dans la galerie commune et impose Pro ($60/mois) pour le Stealth Mode ou les sociétés au-delà de $1M de chiffre d'affaires.
+
+Côté Flux, Flux.1 [schnell] est ouvert sous Apache 2.0, tandis que les poids bruts [dev] restent non commerciaux hors API ou accord.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_midjourney-flux.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Notion &amp; Notion AI — Tarifs actuels Notion &amp; Notion AI</title>
+      <link>https://aikitbase.com/fr/tools/notion-ai-brain/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/notion-ai-brain/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Bases documentaires structurées — Notion AI complet est désormais inclus dans Business — Point souvent mal compris à cause d'anciens tutos : Notion AI n'est plus une option séparée sur Plus, mais est intégré directement dans l'offre Business ($24/siège/mois ou $20 annuel).
+
+Free et Plus n'incluent qu'un essai limité, et les Custom Agents autonomes utilisent un compteur de crédits distinct (~$10 pour 1 000 crédits).</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_notion-ai-brain.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jasper — Tarifs actuels et pertinence réelle de Jasper</title>
+      <link>https://aikitbase.com/fr/tools/jasper-copy/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/jasper-copy/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Plateforme éditoriale Brand Voice — en tenant compte du tarif Pro actuel à $69/mois — Sans données périmées : le forfait Creator à $39 n'existe plus ; Jasper démarre aujourd'hui à Pro ($69/siège/mois ou $59 annuel, essai 7 jours avec carte) puis Business annuel sur devis.
+
+En solo, payer $69/mois se justifie rarement face aux modèles directs ; l'outil sert surtout aux équipes gérant une charte Brand Voice partagée.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_jasper-copy.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Make — Tarifs et limites réels de Make.com</title>
+      <link>https://aikitbase.com/fr/tools/make-automation/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/fr/tools/make-automation/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Orchestrateur visuel webhooks, HTTP et API LLM — avec vraie clé API et gestion d'erreurs — C'est souvent là qu'on voit le plus de naïveté : poser cinq blocs sur Make ne fait pas un système fiable si un webhook arrive en double ou si l'IA répond hors format.
+
+Deux réalités budgétaires aussi : votre abonnement chat grand public ne couvre pas les modules IA de Make (il faut une clé API payante séparée), et Make Free ($0) plafonne à 2 scénarios actifs.</description>
+      <media:content url="https://aikitbase.com/assets/pins/fr_make-automation.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>

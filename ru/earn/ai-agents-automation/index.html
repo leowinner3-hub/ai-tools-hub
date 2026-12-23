@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p:domain_verify" content="1b60dd43ab403600545c07c3feda8d33"/>
+  <meta name="mitgo-verification" content="b8cf6032-2546-4f8e-b727-ef3dcaa016a6" />
+  <title>Автоматизация заявок и поддержки: откуда берутся задачи и реальные бюджеты</title>
+  <meta name="description" content="Не ждите заказчиков с бюджетом в вакууме — покажите рабочий разбор узкого места, а потом упакуйте сценарий.">
+  <link rel="canonical" href="https://aikitbase.com/ru/earn/ai-agents-automation/">
+  <link rel="alternate" hreflang="ru" href="https://aikitbase.com/ru/earn/ai-agents-automation/"><link rel="alternate" hreflang="en" href="https://aikitbase.com/en/earn/ai-agents-automation/"><link rel="alternate" hreflang="de" href="https://aikitbase.com/de/earn/ai-agents-automation/"><link rel="alternate" hreflang="es" href="https://aikitbase.com/es/earn/ai-agents-automation/"><link rel="alternate" hreflang="fr" href="https://aikitbase.com/fr/earn/ai-agents-automation/"><link rel="alternate" hreflang="pt" href="https://aikitbase.com/pt/earn/ai-agents-automation/"><link rel="alternate" hreflang="x-default" href="https://aikitbase.com/en/earn/ai-agents-automation/">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Автоматизация заявок и поддержки: откуда берутся задачи и реальные бюджеты", "description": "Заказчики не ищут «знатока промптов» — они платят за закрытый сбой в процессе. Как это работает на практике в 2026: вы разбираете типовую боль (хаос во входящих заявках, потерянные тикеты), показываете рабочую схему с жёстким JSON и эскалацией — и уже под конкретный спрос рождается платный проект.", "step": [{"@type": "HowToStep", "name": "1. Сначала показывайте решение узкой боли, а не «я делаю любых ИИ-агентов»", "text": "Общие фразы про «внедрю искусственный интеллект в бизнес» не продаются. Возьмите одно конкретное место, где теряются деньги: первичная сортировка заявок с сайта или черновики ответов поддержки по базе знаний. Покажите на тестовых сообщениях, что спорные и финансовые кейсы жёстко уходят человеку, а не решаются нейросетью наобум."}, {"@type": "HowToStep", "name": "2. Соберите рабочий прототип на вебхуках, LLM API и JSON Schema", "text": "Свяжите форму через Make.com (Free $0 до 2 сценариев или Core от ~$12/мес) либо self-hosted n8n. И не забудьте учесть в смете отдельный платный API-ключ провайдера LLM: обычная подписка на чат для вызовов внутри сценария не годится."}, {"@type": "HowToStep", "name": "3. Сдайте регламент проверки ошибок — отсюда и появляется регулярная поддержка", "text": "Прогоните пустые поля, дублирующие вебхуки и таймауты API до сдачи заказчику. Когда бизнес видит предсказуемый результат и понятные границы ответственности, ему логично оставить вас на ежемесячном сопровождении."}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Хватит ли бесплатного тарифа Make для рабочего проекта у клиента?", "acceptedAnswer": {"@type": "Answer", "text": "Make Free ($0) ограничен 2 активными сценариями, 1 000 кредитами и интервалом 15 минут. Для постоянной работы у заказчика обычно переходят на Core (от ~$12/мес) или поднимают self-hosted n8n."}}, {"@type": "Question", "name": "На чём можно протестировать логику разбора заявок прямо сейчас без сервера?", "acceptedAnswer": {"@type": "Answer", "text": "Возьмите бесплатный шаблон промпта в боте @AIToolsAgentsHubBot и прогоните через него 10 реальных сообщений из своей переписки или формы."}}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../../index.html">Mastermind <span>AI Hub</span></a>
+      <nav class="main-nav">
+        <a href="../../../ru/index.html">Каталог</a>
+        <a href="../../../ru/earn/index.html">Заработок с AI</a>
+        <a href="../../../ru/index.html#comparisons">Сравнения</a>
+        <a href="../../../ru/index.html#guides">Гайды</a>
+        <a href="../../../ru/legal/privacy/index.html">152-ФЗ</a>
+      </nav>
+      <div class="lang-switch"><a class="lang-pill active" href="../../../ru/earn/ai-agents-automation/index.html">RU</a><a class="lang-pill" href="../../../en/earn/ai-agents-automation/index.html">EN</a><a class="lang-pill" href="../../../de/earn/ai-agents-automation/index.html">DE</a><a class="lang-pill" href="../../../es/earn/ai-agents-automation/index.html">ES</a><a class="lang-pill" href="../../../fr/earn/ai-agents-automation/index.html">FR</a><a class="lang-pill" href="../../../pt/earn/ai-agents-automation/index.html">PT</a></div>
+    </div>
+  </header>
+  <main class="wrap">
+    
+<section class="hero">
+  <span class="badge">B2B-интеграции • Спрос первичнее сервиса</span>
+  <h1>Автоматизация заявок и поддержки: откуда берутся задачи и реальные бюджеты</h1>
+  <p class="lead">Заказчики не ищут «знатока промптов» — они платят за закрытый сбой в процессе.</p><p class="lead">Как это работает на практике в 2026: вы разбираете типовую боль (хаос во входящих заявках, потерянные тикеты), показываете рабочую схему с жёстким JSON и эскалацией — и уже под конкретный спрос рождается платный проект.</p>
+  <div class="tiers"><div class="tier">Модель: демонстрация узла → внедрение + поддержка</div><div class="tier">Затраты: Make Free $0 / Core ~$12+ + LLM API по токенам</div><div class="tier">Навыки: вебхуки, JSON Schema, ручные тесты</div></div>
+  <p class="erid-note">Тарифы и лимиты сверены с официальными сайтами разработчиков (декабрь 2026). Перед подключением обязательно проверьте актуальные условия на странице сервиса.</p>
+  <div class="btn-row" style="margin-top:20px;">
+    <a class="btn btn-primary" href="../../../go/ru_make_hub?src=site_ru_earn_ai-agents-automation" data-go-offer="ru_make_hub" data-go-src="site_ru_earn_ai-agents-automation" rel="nofollow sponsored">Перейти к сервису →</a>
+    <a class="btn btn-secondary" href="https://t.me/AIToolsAgentsHubBot?start=gift_lead_agent" target="_blank" rel="noopener">Бесплатный шаблон в Telegram-боте →</a>
+    <a class="btn btn-secondary" href="../index.html">Заработок с AI</a>
+  </div>
+  
+</section>
+<section class="panel">
+  <h2>Как это устроено шаг за шагом</h2>
+  <div class="faq-item"><h3>1. Сначала показывайте решение узкой боли, а не «я делаю любых ИИ-агентов»</h3><div class="prose"><p>Общие фразы про «внедрю искусственный интеллект в бизнес» не продаются. Возьмите одно конкретное место, где теряются деньги: первичная сортировка заявок с сайта или черновики ответов поддержки по базе знаний.</p><p>Покажите на тестовых сообщениях, что спорные и финансовые кейсы жёстко уходят человеку, а не решаются нейросетью наобум.</p></div></div><div class="faq-item"><h3>2. Соберите рабочий прототип на вебхуках, LLM API и JSON Schema</h3><div class="prose"><p>Свяжите форму через Make.com (Free $0 до 2 сценариев или Core от ~$12/мес) либо self-hosted n8n.</p><p>И не забудьте учесть в смете отдельный платный API-ключ провайдера LLM: обычная подписка на чат для вызовов внутри сценария не годится.</p></div></div><div class="faq-item"><h3>3. Сдайте регламент проверки ошибок — отсюда и появляется регулярная поддержка</h3><div class="prose"><p>Прогоните пустые поля, дублирующие вебхуки и таймауты API до сдачи заказчику.</p><p>Когда бизнес видит предсказуемый результат и понятные границы ответственности, ему логично оставить вас на ежемесячном сопровождении.</p></div></div>
+</section>
+<h2>Какие инструменты берут под эту задачу</h2>
+<section class="grid"><article class="card"><div><div class="meta-row"><span class="cat-tag">Agents &amp; Automation</span><span class="rating">make.com</span></div><h3 style="margin-top:10px;">Make (make.com)</h3><p style="color:var(--muted); margin:0;">Визуальный конструктор связок: вебхуки, HTTP-запросы, CRM и модели через отдельные API-ключи</p></div><div><div class="btn-row"><a class="btn btn-primary" href="../../tools/make-automation/index.html">Посмотреть разбор и промпт</a><a class="btn btn-secondary" href="../../../go/ru_make_hub?src=site_ru_earn_stack_make-automation" data-go-offer="ru_make_hub" data-go-src="site_ru_earn_stack_make-automation" rel="nofollow sponsored">Перейти к сервису</a></div></div></article><article class="card"><div><div class="meta-row"><span class="cat-tag">Analysis &amp; Writing</span><span class="rating">claude.ai</span></div><h3 style="margin-top:10px;">Claude (Anthropic) и доступ через GoGPT</h3><p style="color:var(--muted); margin:0;">Разбор длинных договоров, PDF и текстов с окном предпросмотра Artifacts — без лишнего канцелярита</p></div><div><div class="btn-row"><a class="btn btn-primary" href="../../tools/claude-workspace/index.html">Посмотреть разбор и промпт</a><a class="btn btn-secondary" href="../../../go/ru_claude_hub?src=site_ru_earn_stack_claude-workspace" data-go-offer="ru_claude_hub" data-go-src="site_ru_earn_stack_claude-workspace" rel="nofollow sponsored">Перейти к сервису</a></div></div></article></section>
+<section class="panel">
+  <h2>Рабочий промпт на проверку (копируется в 1 клик)</h2>
+  <div class="prompt-box" id="earn-prompt-ai-agents-automation">Смотри, я хочу сначала показать предпринимателю из ниши [НИША] пользу на конкретном узком месте — без красивых обещаний. Разбери по шагам процесс первичной сортировки входящих заявок: какие поля брать из формы, строгую JSON-схему ответа, когда сценарий обязан передать заявку человеку и на каких 5 плохих примерах его нужно проверить до показа.</div>
+  <button class="btn btn-secondary" type="button" data-copy-target="earn-prompt-ai-agents-automation" data-label-default="Скопировать промпт" data-label-done="Скопировано!">Скопировать промпт</button>
+</section>
+
+<section class="panel">
+  <h2>Если хочется посмотреть внутрянку в коде: бот + 5 JSON-сценариев</h2>
+  <p class="lead">Сначала можно забрать бесплатный промпт для разбора входящих заявок в боте @AIToolsAgentsHubBot и проверить идею руками.</p><p class="lead">Если нужен готовый каркас — открывайте пакет starter_pack_ru_001: 5 JSON-сценариев для n8n (со спецификацией переноса в Make/Python), системные промпты и чеклист внедрения (потребуется свой API-ключ LLM).</p>
+  <div class="btn-row" style="margin-top:16px;">
+    <a class="btn btn-primary" href="https://web.tribute.tg/p/O5n" target="_blank" rel="noopener">Открыть пакет 5 AI-агентов →</a>
+    <a class="btn btn-secondary" href="https://web.tribute.tg/s/1gAT" target="_blank" rel="noopener">Открыть закрытый клуб (690 ₽/мес) →</a>
+    <a class="btn btn-secondary" href="https://t.me/AIToolsAgentsHubBot?start=gift_lead_agent" target="_blank" rel="noopener">Бесплатный шаблон в Telegram-боте →</a>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Частые вопросы без прикрас</h2>
+  <div class="faq-item"><h3>Хватит ли бесплатного тарифа Make для рабочего проекта у клиента?</h3><div class="prose"><p>Make Free ($0) ограничен 2 активными сценариями, 1 000 кредитами и интервалом 15 минут. Для постоянной работы у заказчика обычно переходят на Core (от ~$12/мес) или поднимают self-hosted n8n.</p></div></div><div class="faq-item"><h3>На чём можно протестировать логику разбора заявок прямо сейчас без сервера?</h3><div class="prose"><p>Возьмите бесплатный шаблон промпта в боте @AIToolsAgentsHubBot и прогоните через него 10 реальных сообщений из своей переписки или формы.</p></div></div>
+</section>
+
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Независимый справочник AI-инструментов и официальных тарифов. Если интересно разбираться во внутрянке без лишнего шума — заходите в Telegram-бот.</p>
+      <p>
+        <a href="../../../ru/legal/privacy/index.html">152-ФЗ</a> ·
+        <a href="../../../ru/legal/disclosure/index.html">О рекламе</a> ·
+        <a href="../../../ru/legal/cookies/index.html">Cookies</a>
+      </p>
+    </div>
+  </footer>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

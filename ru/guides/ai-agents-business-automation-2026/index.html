@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p:domain_verify" content="1b60dd43ab403600545c07c3feda8d33"/>
+  <meta name="mitgo-verification" content="b8cf6032-2546-4f8e-b727-ef3dcaa016a6" />
+  <title>Внутрянка 5 JSON-сценариев AI-агентов (starter_pack_ru_001): как устроены без магии</title>
+  <meta name="description" content="Смотрите, в чём беда большинства «AI-агентов» из роликов: на видео они отвечают красиво, а в реальном бизнесе отправляют клиенту выдуманную скидку или падают на пустом поле. Ниже — честный разбор состава пакета starter_pack_ru_001: 5 готовых JSON-схем для n8n (плюс перенос в Make/Python), жёсткие предохранители и что нужно от вас для запуска.">
+  <link rel="canonical" href="https://aikitbase.com/ru/guides/ai-agents-business-automation-2026/">
+  <link rel="alternate" hreflang="ru" href="https://aikitbase.com/ru/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="en" href="https://aikitbase.com/en/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="de" href="https://aikitbase.com/de/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="es" href="https://aikitbase.com/es/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="fr" href="https://aikitbase.com/fr/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="pt" href="https://aikitbase.com/pt/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="x-default" href="https://aikitbase.com/en/guides/ai-agents-business-automation-2026/">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <!-- Yandex.RTB -->
+  <script>window.yaContextCb=window.yaContextCb||[]</script>
+  <script src="https://yandex.ru/ads/system/context.js" async></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../../index.html">Mastermind <span>AI Hub</span></a>
+      <nav class="main-nav">
+        <a href="../../../ru/index.html">Каталог</a>
+        <a href="../../../ru/earn/index.html">Заработок с AI</a>
+        <a href="../../../ru/index.html#comparisons">Сравнения</a>
+        <a href="../../../ru/index.html#guides">Гайды</a>
+        <a href="../../../ru/legal/privacy/index.html">152-ФЗ</a>
+      </nav>
+      <div class="lang-switch"><a class="lang-pill active" href="../../../ru/guides/ai-agents-business-automation-2026/index.html">RU</a><a class="lang-pill" href="../../../en/guides/ai-agents-business-automation-2026/index.html">EN</a><a class="lang-pill" href="../../../de/guides/ai-agents-business-automation-2026/index.html">DE</a><a class="lang-pill" href="../../../es/guides/ai-agents-business-automation-2026/index.html">ES</a><a class="lang-pill" href="../../../fr/guides/ai-agents-business-automation-2026/index.html">FR</a><a class="lang-pill" href="../../../pt/guides/ai-agents-business-automation-2026/index.html">PT</a></div>
+    </div>
+  </header>
+  <main class="wrap">
+    
+<section class="hero">
+  <span class="badge">Гайды</span>
+  <h1>Внутрянка 5 JSON-сценариев AI-агентов (starter_pack_ru_001): как устроены без магии</h1>
+  <p class="lead">Смотрите, в чём беда большинства «AI-агентов» из роликов: на видео они отвечают красиво, а в реальном бизнесе отправляют клиенту выдуманную скидку или падают на пустом поле.</p><p class="lead">Ниже — честный разбор состава пакета starter_pack_ru_001: 5 готовых JSON-схем для n8n (плюс перенос в Make/Python), жёсткие предохранители и что нужно от вас для запуска.</p>
+</section>
+
+<aside class="ad-container" data-ad-contour="rsya" aria-label="Реклама">
+  <span class="ad-label">Реклама • RSYA</span>
+  <!-- Yandex.RTB R-A-20673148-1 -->
+  <div id="yandex_rtb_R-A-20673148-1" style="margin-top:10px;"></div>
+  <script>
+  window.yaContextCb.push(() => {
+    Ya.Context.AdvManager.render({
+      "blockId": "R-A-20673148-1",
+      "renderTo": "yandex_rtb_R-A-20673148-1"
+    })
+  })
+  </script>
+</aside>
+
+<section class="panel prose"><h2>1. Почему свободный ответ чата не годится в CRM — нужны JSON-контракты</h2><p>Когда нейросеть отвечает абзацем свободного текста, следующая нода в CRM или таблице рано или поздно спотыкается.</p><p>Поэтому внутри каждого сценария зашиты жёсткий JSON-формат (response_format: json_object), проверка обязательных полей в Code-нодах и защита от повторных вебхуков по X-Idempotency-Key.</p></section><section class="panel prose"><h2>2. Агент 01: первичный разбор входящих заявок</h2><p>Принимает вебхук POST /webhooks/lead-intake, оценивает заявку по заданным критериям ICP (0..100) и маршрутизирует её дальше.</p><p>Если хотите сначала проверить саму логику руками без развёртывания сервера — бесплатный шаблон этого промпта лежит в боте @AIToolsAgentsHubBot.</p></section><section class="panel prose"><h2>3. Агент 02: сортировка обращений поддержки с принудительным стоп-краном</h2><p>До отправки запроса в модель скрипт маскирует номера карт и ключи.</p><p>Дальше классификатор на уровне кода останавливает любые автоответы в темах BILLING, SECURITY, REFUND и приоритетах P1/P2 — такие кейсы идут строго живому оператору.</p></section><section class="panel prose"><h2>4. Агент 03: подготовка черновиков в каналы через очередь подтверждения</h2><p>Сценарий переупаковывает статью или расшифровку в заготовки для Telegram, LinkedIn и X с UTM-метками, но не кидает их сразу в ленту, а отправляет на webhook очереди подтверждения.</p></section><section class="panel prose"><h2>5. Агент 04: отслеживание изменений на страницах конкурентов по SHA-256</h2><p>Вместо того чтобы спрашивать у модели «что нового на рынке» (где она легко дофантазирует), сценарий считает хэш SHA-256 отслеживаемой страницы и при изменении забирает дословные фрагменты.</p></section><section class="panel prose"><h2>6. Агент 05: сводка Realized Cash и PNCF без «математики нейросети»</h2><p>Языковым моделям нельзя доверять бухгалтерскую арифметику. Поэтому выручка, комиссии, возвраты и чистый итог PNCF считаются детерминированно в коде в целых единицах, а модель лишь аккуратно оформляет текст сводки.</p></section><section class="panel prose"><h2>7. Что реально потребуется от вас и где взять файлы</h2><p>Без иллюзий про «кнопку запуска»: внутри архива 5 нативных JSON-файлов для n8n (каждый содержит meta.portableSpec с раскладкой под Make и JSON Schema), файл SYSTEM_PROMPTS.md и DEPLOYMENT_CHECKLIST.md.</p><p>Для работы вам понадобятся свой раннер (n8n, Make или Python) и собственный OpenAI-совместимый ключ LLM_API_KEY. Бесплатный стартовый промпт забирается в @AIToolsAgentsHubBot, полный пакет starter_pack_ru_001 — по ссылке https://web.tribute.tg/p/O5n.</p></section>
+<section class="panel">
+  <a class="btn btn-primary" href="../../../go/ru_make_hub?src=site_ru_guide_ai-agents-business-automation-2026" data-go-offer="ru_make_hub" data-go-src="site_ru_guide_ai-agents-business-automation-2026" rel="nofollow sponsored">Перейти к сервису →</a>
+</section>
+
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Независимый справочник AI-инструментов и официальных тарифов. Если интересно разбираться во внутрянке без лишнего шума — заходите в Telegram-бот.</p>
+      <p>
+        <a href="../../../ru/legal/privacy/index.html">152-ФЗ</a> ·
+        <a href="../../../ru/legal/disclosure/index.html">О рекламе</a> ·
+        <a href="../../../ru/legal/cookies/index.html">Cookies</a>
+      </p>
+    </div>
+  </footer>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

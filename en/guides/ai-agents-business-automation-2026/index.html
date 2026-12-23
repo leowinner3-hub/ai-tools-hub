@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="p:domain_verify" content="1b60dd43ab403600545c07c3feda8d33"/>
+  <meta name="mitgo-verification" content="b8cf6032-2546-4f8e-b727-ef3dcaa016a6" />
+  <title>Inside 5 JSON AI Agent Templates (starter_pack_ru_001): Real Safeguards, No Magic</title>
+  <meta name="description" content="Here is why most demo AI agents break the moment they touch real customer messages: free-form LLM replies leak sensitive tokens, miss CRM fields, or hallucinate promises around refunds. Here is the actual anatomy of starter_pack_ru_001—5 n8n JSON workflows (with Make/Python portable specs), deterministic guardrails, and what you need to run them.">
+  <link rel="canonical" href="https://aikitbase.com/en/guides/ai-agents-business-automation-2026/">
+  <link rel="alternate" hreflang="ru" href="https://aikitbase.com/ru/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="en" href="https://aikitbase.com/en/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="de" href="https://aikitbase.com/de/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="es" href="https://aikitbase.com/es/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="fr" href="https://aikitbase.com/fr/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="pt" href="https://aikitbase.com/pt/guides/ai-agents-business-automation-2026/"><link rel="alternate" hreflang="x-default" href="https://aikitbase.com/en/guides/ai-agents-business-automation-2026/">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../../index.html">Mastermind <span>AI Hub</span></a>
+      <nav class="main-nav">
+        <a href="../../../en/index.html">Catalog</a>
+        <a href="../../../en/earn/index.html">Earn with AI</a>
+        <a href="../../../en/index.html#comparisons">Comparisons</a>
+        <a href="../../../en/index.html#guides">Guides</a>
+        <a href="../../../en/legal/privacy/index.html">Privacy</a>
+      </nav>
+      <div class="lang-switch"><a class="lang-pill" href="../../../ru/guides/ai-agents-business-automation-2026/index.html">RU</a><a class="lang-pill active" href="../../../en/guides/ai-agents-business-automation-2026/index.html">EN</a><a class="lang-pill" href="../../../de/guides/ai-agents-business-automation-2026/index.html">DE</a><a class="lang-pill" href="../../../es/guides/ai-agents-business-automation-2026/index.html">ES</a><a class="lang-pill" href="../../../fr/guides/ai-agents-business-automation-2026/index.html">FR</a><a class="lang-pill" href="../../../pt/guides/ai-agents-business-automation-2026/index.html">PT</a></div>
+    </div>
+  </header>
+  <main class="wrap">
+    
+<section class="hero">
+  <span class="badge">Guides</span>
+  <h1>Inside 5 JSON AI Agent Templates (starter_pack_ru_001): Real Safeguards, No Magic</h1>
+  <p class="lead">Here is why most demo AI agents break the moment they touch real customer messages: free-form LLM replies leak sensitive tokens, miss CRM fields, or hallucinate promises around refunds.</p><p class="lead">Here is the actual anatomy of starter_pack_ru_001—5 n8n JSON workflows (with Make/Python portable specs), deterministic guardrails, and what you need to run them.</p>
+</section>
+
+<aside class="ad-container" data-ad-contour="monetag-native" aria-label="Sponsored">
+  <span class="ad-label">Sponsored • MONETAG-NATIVE</span>
+  <h3 style="margin-top:6px;">Clean Native Ad Container (/guides/ only)</h3>
+  <p style="color:var(--muted); margin:0;">Tool review cards (/tools/), /earn/ playbooks, and comparisons (/vs/) stay ad-free so you can read specs without clutter.</p>
+</aside>
+
+<section class="panel prose"><h2>1. Why Workflows Enforce JSON Contracts &amp; Idempotency</h2><p>Unstructured paragraphs break downstream CRM and helpdesk automation fast.</p><p>Each workflow locks output into strict JSON schemas, validates required keys inside code nodes, and tracks X-Idempotency-Key headers so duplicate webhooks never double-write records.</p></section><section class="panel prose"><h2>2. Agent 01: Inbound B2B Lead Enrichment &amp; Scoring</h2><p>Receives POST /webhooks/lead-intake payloads, scores fit against ICP criteria (0–100), and routes qualified leads.</p><p>Want to test the classification prompt manually first before hosting n8n? Grab the free prompt version in @AIToolsAgentsHubBot.</p></section><section class="panel prose"><h2>3. Agent 02: Support Triage With Hard Escalation Stops</h2><p>Code nodes mask card numbers and API secrets before sending text to an LLM, then enforce deterministic escalation.</p><p>Anything tagged BILLING, SECURITY, REFUND, or P1/P2 never auto-sends—it goes directly to a human operator.</p></section><section class="panel prose"><h2>4. Agent 03: Content Repurposing Behind an Approval Queue</h2><p>Turns a source article or transcript into UTM-tagged drafts for Telegram, LinkedIn, and X, pushing them to an approval queue webhook instead of auto-posting blind.</p></section><section class="panel prose"><h2>5. Agent 04: SHA-256 Competitor Pricing &amp; Release Watcher</h2><p>Rather than asking an LLM what changed from memory, the workflow hashes watched pages via SHA-256 and extracts verbatim excerpts only when a hash actually changes.</p></section><section class="panel prose"><h2>6. Agent 05: Integer Realized Cash &amp; PNCF Ops Digest</h2><p>LLMs should never do financial math. Revenue, provider fees, refunds, and PNCF are calculated deterministically in integer minor units inside code nodes, with the model handling only clean digest formatting.</p></section><section class="panel prose"><h2>7. What You Need to Run It</h2><p>Zero fairy-tale setup claims: the archive holds 5 n8n JSON files (each carrying meta.portableSpec for Make/Python porting), SYSTEM_PROMPTS.md, and DEPLOYMENT_CHECKLIST.md.</p><p>You supply your own runner (n8n, Make, or Python) and an OpenAI-compatible LLM_API_KEY. Try the free lead prompt in @AIToolsAgentsHubBot or access the full archive at https://web.tribute.tg/p/O5n.</p></section>
+<section class="panel">
+  <a class="btn btn-primary" href="../../../go/global_make_ai?src=site_en_guide_ai-agents-business-automation-2026" data-go-offer="global_make_ai" data-go-src="site_en_guide_ai-agents-business-automation-2026" rel="nofollow sponsored">Visit Official Site →</a>
+</section>
+
+    
+<section class="panel" aria-label="Email Digest">
+  <h3>Weekly Field Notes (Double Opt-In)</h3>
+  <p class="lead">If you want to see behind the scenes—real pricing updates and tested workflows, zero hype. Confirm once via Double Opt-In.</p>
+  <form id="doi-subscribe-form" action="/api/subscribe" method="post" data-lang="en" data-ok-msg="Confirmation link prepared! Check your inbox to activate Double Opt-In.">
+    <div class="form-row">
+      <input class="input" type="email" name="email" required placeholder="you@company.com" aria-label="Email">
+      <button class="btn btn-primary" type="submit">Send Confirmation Link</button>
+    </div>
+    <label style="display:block; margin-top:10px; font-size:0.84rem; color:var(--muted);">
+      <input type="checkbox" required> I agree to receive weekly AI digests (GDPR Double Opt-In, 1-click unsubscribe).
+    </label>
+    <p id="doi-status" style="margin:10px 0 0; color:var(--ok); font-weight:600;"></p>
+  </form>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Independent AI Workflow Directory • Honest specs, zero hype.</p>
+      <p>
+        <a href="../../../en/legal/privacy/index.html">Privacy</a> ·
+        <a href="../../../en/legal/disclosure/index.html">Disclosure</a> ·
+        <a href="../../../en/legal/cookies/index.html">Cookies</a>
+      </p>
+    </div>
+  </footer>
+  <script src="../../../assets/app.js" defer></script>
+</body>
+</html>

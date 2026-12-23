@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>AI Mastermind Hub — Honest AI Tool Pricing, Limits &amp; Playbooks</title>
+    <link>https://aikitbase.com/en/</link>
+    <description>Vendor-verified USD pricing, real free-tier ceilings, commercial licensing rules, and grounded workflows without AI hype.</description>
+    <item>
+      <title>Cursor — Cursor Pricing, Real Limits &amp; Alternatives</title>
+      <link>https://aikitbase.com/en/tools/cursor-ai/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/cursor-ai/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>VS Code-based AI editor for multi-file changes when you actually know what you are building — The difference shows up in project structure: hand Cursor a vague prompt with no architecture, and it generates plausible-looking code that breaks five files away.
+
+In real day-to-day engineering, Cursor works well because it indexes your repository, edits linked modules together through Composer, and inspects terminal failures inline. Paid plans on cursor.com are billed in USD via usage-credit pools.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_cursor-ai.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Claude (Anthropic) — Claude Official Pricing, Limits &amp; Alternatives</title>
+      <link>https://aikitbase.com/en/tools/claude-workspace/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/claude-workspace/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>200K-context workspace for dense PDFs, contracts, and Artifacts without wooden boilerplate — Here is what separates Claude in real work: when you drop a messy 100-page contract, spec, or codebase into it, the 200K-token window and side-by-side Artifacts panel hold details without drifting into fluff.
+
+Notice the boundary most people overlook: consumer plans ($20/mo Pro, $100+/mo Max) cover claude.ai and Claude Code, whereas automated workflow calls via API on platform.claude.com are billed separately per token.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_claude-workspace.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Perplexity AI — Perplexity AI Official Pricing &amp; Real Limits</title>
+      <link>https://aikitbase.com/en/tools/perplexity-research/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/perplexity-research/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Live web answer engine with inline citations so you can verify facts before trusting them — The quickest way to publish nonsense is trusting an ungrounded LLM answer from memory. Perplexity pulls live pages and attaches numbered links so you can inspect primary billing docs and technical rules directly.
+
+Free covers everyday queries with tight daily Pro caps, while Pro ($20/mo) raises Deep Research limits and unlocks manual model switching.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_perplexity-research.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Gamma — Gamma Pricing, Credits &amp; Export Limits</title>
+      <link>https://aikitbase.com/en/tools/gamma-slides/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/gamma-slides/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Structured slide-deck drafting from rough notes with editable PPTX and PDF export — Here is the honest reality behind AI slide builders: Gamma saves you from staring at a blank PowerPoint template by organizing rough notes into clean card layouts, though you still need to supply real client numbers and sanity-check the story.
+
+Watch the Free tier catch most newcomers miss: the 400 starter credits are one-time only (they do not refill monthly) and exports carry a Gamma badge until Plus ($12/mo, $9/mo annual).</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_gamma-slides.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>ElevenLabs — ElevenLabs Pricing, Credits &amp; Commercial License Rules</title>
+      <link>https://aikitbase.com/en/tools/elevenlabs-voice/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/elevenlabs-voice/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Natural TTS and multilingual dubbing—with strict non-commercial limits on Free — Here is the catch newcomers ignore: generating monetized YouTube audio on ElevenLabs Free violates vendor terms, because Free (10k credits/mo) is strictly non-commercial and requires attribution.
+
+If you run faceless videos or client dubbing seriously, commercial rights begin on Starter ($6/mo for ~30 minutes of speech at ~1 credit per character), with clean REST API integration on every tier.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_elevenlabs-voice.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>HeyGen — HeyGen Pricing, Watermark Rules &amp; Modular Workflow</title>
+      <link>https://aikitbase.com/en/tools/heygen-avatars/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/heygen-avatars/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>AI presenter openers &amp; video dubbing—without burning credits on talking heads for a whole minute — Here is where most creators waste credits on AI avatars: generating a full 60-second talking head when viewers actually want to see the screen, real workflows, and plain proof.
+
+A cleaner approach is rendering short 3–4s modular avatar hooks and cutting straight into screen recordings. Free gives up to 3 watermarked 1-minute clips/mo; watermark-free 1080p starts on Creator ($29/mo, $24/mo annual).</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_heygen-avatars.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Midjourney &amp; Flux (Black Forest Labs) — Midjourney vs Flux Pricing &amp; Commercial Licenses</title>
+      <link>https://aikitbase.com/en/tools/midjourney-flux/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/midjourney-flux/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Two separate image engines with very different licensing rules—check them before client delivery — People lump Midjourney and Flux together, then get tripped up by licensing and privacy terms. Midjourney has no permanent free tier (Basic starts at $10/mo), keeps Basic/Standard outputs in the public gallery, and requires Pro ($60/mo) for Stealth Mode or companies over $1M annual revenue.
+
+Flux from Black Forest Labs splits models too: Flux.1 [schnell] carries an open Apache 2.0 commercial license, whereas raw [dev] weights are non-commercial without a separate agreement.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_midjourney-flux.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Notion &amp; Notion AI — Notion &amp; Notion AI Official Pricing Breakdown</title>
+      <link>https://aikitbase.com/en/tools/notion-ai-brain/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/notion-ai-brain/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Relational docs and wikis where full Notion AI now lives inside Business ($24/seat/mo) — Here is what changed in Notion pricing that trips people up on older tutorials: Notion AI is no longer a cheap add-on tacked onto Free or Plus—full Notion AI is bundled inside Business ($24/seat/mo, $20 annual).
+
+Free and Plus only grant a tiny AI trial, while autonomous Custom Agents consume separate metered credits after trial (~$10 per 1,000 monthly credits). Always keep exports portable via Markdown/CSV.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_notion-ai-brain.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jasper — Jasper AI Current Pricing &amp; Realistic Fit</title>
+      <link>https://aikitbase.com/en/tools/jasper-copy/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/jasper-copy/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Marketing workspace for Brand Voice rules and campaign briefs—check the current $69 Pro price — Let us skip outdated review lists: Jasper retired its $39 Creator tier, so entry pricing is now Pro ($69/seat/mo, or $59/mo annual, with a 7-day card-backed trial) alongside custom annual Business.
+
+Solo creators rarely need a $69/mo wrapper if they maintain clean prompts directly in Claude or ChatGPT; Jasper makes sense mainly when marketing teams share strict Brand Voice profiles and Knowledge assets.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_jasper-copy.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Make — Make.com Official Pricing, Credits &amp; Free Limits</title>
+      <link>https://aikitbase.com/en/tools/make-automation/?utm_source=pinterest</link>
+      <guid isPermaLink="true">https://aikitbase.com/en/tools/make-automation/?utm_source=pinterest</guid>
+      <pubDate>Wed, 23 Dec 2026 07:57:11 +0000</pubDate>
+      <description>Visual workflow builder for webhooks, HTTP, and LLM APIs—not magic 'set-and-forget' income — Here is where most no-code AI tutorials mislead people: dragging five modules onto a Make canvas does not create a reliable system if duplicate webhooks or free-form text outputs break your CRM.
+
+Watch two real billing constraints too: consumer chat subscriptions do not power Make's AI steps (you need a separate pay-as-you-go LLM API key), and Make Free ($0) caps you at 2 active scenarios with a 15-minute minimum polling interval.</description>
+      <media:content url="https://aikitbase.com/assets/pins/en_make-automation.png" medium="image" type="image/png" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>
