@@ -31,7 +31,7 @@ UI = {
         "nav_vs": "Compare",
         "nav_alt": "Alternatives",
         "nav_guides": "Guides",
-        "nav_earn": "Earn",
+        "nav_earn": "Earn with AI",
         "eyebrow": "AIKitBase • Independent AI & SaaS Stack Directory",
         "hero_title": "Build automated AI stacks without buying the wrong subscriptions",
         "hero_lead": "Honest tool specs, commercial license checks, ready-to-run automation stacks, and side-by-side comparisons across 19 practical AI and SaaS platforms.",
@@ -106,7 +106,7 @@ UI = {
         "nav_vs": "Сравнения",
         "nav_alt": "Альтернативы",
         "nav_guides": "Гайды",
-        "nav_earn": "Продукты",
+        "nav_earn": "Заработок",
         "eyebrow": "AIKitBase • Независимый навигатор AI и SaaS-стеков",
         "hero_title": "Собирайте рабочие AI-связки без лишних подписок и сюрпризов с лицензиями",
         "hero_lead": "19 проверенных платформ для бизнеса, авторов и автоматизации: реальные тарифы, коммерческие права, аналоги для РФ и готовые схемы запуска.",
@@ -171,7 +171,7 @@ UI = {
         "est_per_mo": "/ мес",
     },
     "de": {
-        "nav_tools": "Tools", "nav_workflows": "Workflows", "nav_vs": "Vergleiche", "nav_alt": "Alternativen", "nav_guides": "Guides", "nav_earn": "Modelle",
+        "nav_tools": "Tools", "nav_workflows": "Workflows", "nav_vs": "Vergleiche", "nav_alt": "Alternativen", "nav_guides": "Guides", "nav_earn": "Verdienen",
         "eyebrow": "AIKitBase • Unabhängiges KI- & SaaS-Verzeichnis",
         "hero_title": "Automatisierte KI-Stacks ohne teure Fehl-Abos",
         "hero_lead": "Ehrliche Preis-Checks, kommerzielle Lizenzregeln, fertige Automatisierungs-Workflows und direkte Vergleiche für 19 KI- und SaaS-Plattformen.",
@@ -201,7 +201,7 @@ UI = {
         "alt_callout_title": "Empfohlene Alternative", "crumb_home": "Start", "tag_tier1": "Geprüft", "tag_ru_ok": "RU OK", "tag_caution": "Limits prüfen", "est_per_mo": "/ Mo",
     },
     "es": {
-        "nav_tools": "Herramientas", "nav_workflows": "Flujos", "nav_vs": "Comparar", "nav_alt": "Alternativas", "nav_guides": "Guías", "nav_earn": "Modelos",
+        "nav_tools": "Herramientas", "nav_workflows": "Flujos", "nav_vs": "Comparar", "nav_alt": "Alternativas", "nav_guides": "Guías", "nav_earn": "Ganar con IA",
         "eyebrow": "AIKitBase • Directorio independiente de IA y SaaS",
         "hero_title": "Construye stacks de IA automatizados sin pagar suscripciones de más",
         "hero_lead": "Precios verificados, licencias comerciales claras, flujos listos y comparativas directas entre 19 plataformas de IA y SaaS.",
@@ -231,7 +231,7 @@ UI = {
         "alt_callout_title": "Alternativa comercial recomendada", "crumb_home": "Inicio", "tag_tier1": "Verificado", "tag_ru_ok": "RU OK", "tag_caution": "Ver límites", "est_per_mo": "/ mes",
     },
     "fr": {
-        "nav_tools": "Outils", "nav_workflows": "Workflows", "nav_vs": "Comparer", "nav_alt": "Alternatives", "nav_guides": "Guides", "nav_earn": "Modèles",
+        "nav_tools": "Outils", "nav_workflows": "Workflows", "nav_vs": "Comparer", "nav_alt": "Alternatives", "nav_guides": "Guides", "nav_earn": "Revenus IA",
         "eyebrow": "AIKitBase • Répertoire indépendant IA & SaaS",
         "hero_title": "Assemblez vos stacks IA automatisés sans abonnements inutiles",
         "hero_lead": "Tarifs vérifiés, droits commerciaux clairs, stacks prêts à l'emploi et comparatifs sur 19 plateformes IA et SaaS.",
@@ -261,7 +261,7 @@ UI = {
         "alt_callout_title": "Alternative commerciale recommandée", "crumb_home": "Accueil", "tag_tier1": "Vérifié", "tag_ru_ok": "RU OK", "tag_caution": "Voir limites", "est_per_mo": "/ mois",
     },
     "pt": {
-        "nav_tools": "Ferramentas", "nav_workflows": "Fluxos", "nav_vs": "Comparar", "nav_alt": "Alternativas", "nav_guides": "Guias", "nav_earn": "Modelos",
+        "nav_tools": "Ferramentas", "nav_workflows": "Fluxos", "nav_vs": "Comparar", "nav_alt": "Alternativas", "nav_guides": "Guias", "nav_earn": "Ganar con IA",
         "eyebrow": "AIKitBase • Diretório independente de IA e SaaS",
         "hero_title": "Monte stacks de IA automatizados sem assinar ferramentas erradas",
         "hero_lead": "Preços verificados, regras comerciais reais, fluxos prontos e comparativos diretos de 19 plataformas de IA e SaaS.",

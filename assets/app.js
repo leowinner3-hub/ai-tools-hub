@@ -98,6 +98,22 @@
     });
   }
 
+  // 3b. Recurring Affiliate Table Market Filter
+  const affTable = document.getElementById("affiliate-table");
+  if (affTable) {
+    document.querySelectorAll("[data-aff-filter]").forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        const mode = pill.getAttribute("data-aff-filter") || "all";
+        document.querySelectorAll("[data-aff-filter]").forEach(function (x) { x.classList.remove("active"); });
+        pill.classList.add("active");
+        affTable.querySelectorAll(".aff-row").forEach(function (row) {
+          const m = row.getAttribute("data-aff-market");
+          row.style.display = (mode === "all" || m === mode) ? "" : "none";
+        });
+      });
+    });
+  }
+
   // 4. Interactive Earn with AI Track Selector
   const earnBox = document.getElementById("earn-finder-box");
   if (earnBox) {

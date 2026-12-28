@@ -26,6 +26,12 @@ from catalog_data import (  # noqa: E402
     UI,
     WORKFLOWS,
 )
+from earn_data import (  # noqa: E402
+    AFFILIATE_PROGRAMS,
+    AFFILIATE_TRAPS,
+    EARN_EXTRA_TRACKS,
+    EARN_HOME_COPY,
+)
 
 SITE_BASE = "https://aikitbase.com"
 TODAY = "2026-12-28"
@@ -514,6 +520,158 @@ def render_guide_cards(lang: str, depth: int, snapshot: dict, prefix_lang: bool 
     return "\n".join(cards)
 
 
+
+def render_affiliate_table(lang: str, depth: int, offers: dict, tools_by_slug: dict, prefix_lang: bool = False) -> str:
+    p = rel_prefix(depth)
+    ec = loc(EARN_HOME_COPY, lang)
+    u = UI[lang]
+    rows = []
+    for prog in AFFILIATE_PROGRAMS:
+        t_slug = prog["slug"]
+        t_href = f"{p}{lang}/tools/{t_slug}/index.html" if prefix_lang else f"../tools/{t_slug}/index.html"
+        go_url, _ = offer_href(prog["offer_key"], f"site_{lang}_aff_{t_slug}", depth, offers)
+        mkt_badge = "status-ok" if prog["market"] == "ru" else "status-info"
+        mkt_txt = "RUB" if prog["market"] == "ru" else "USD"
+        rows.append(
+            f'<tr class="aff-row" data-aff-market="{prog["market"]}">'
+            f'<td><strong><a href="{t_href}" style="color:var(--text);">{esc(prog["name"])}</a></strong>'
+            f' <span class="status-tag {mkt_badge}" style="margin-left:6px;">{mkt_txt}</span>'
+            f'<div style="font-size:0.82rem;color:var(--text-muted);margin-top:3px;">{esc(loc(prog["fit"], lang))}</div></td>'
+            f'<td style="font-family:var(--font-mono);font-weight:700;color:var(--accent);white-space:nowrap;">{esc(prog["commission"])}</td>'
+            f'<td>{esc(loc(prog["duration"], lang))}</td>'
+            f'<td><div>{esc(prog["network"])}</div><div style="font-size:0.8rem;color:var(--text-muted);">{esc(loc(prog["cookie"], lang))} · {esc(loc(prog["payout"], lang))}</div></td>'
+            f'<td style="white-space:nowrap;">'
+            f'<a class="btn btn-primary btn-sm" href="{esc(prog["program_url"])}" target="_blank" rel="nofollow sponsored noopener">{esc(ec["btn_join"])}</a> '
+            f'<a class="btn btn-secondary btn-sm" href="{t_href}">{esc(ec["btn_review"])}</a>'
+            f'</td></tr>'
+        )
+    traps = "".join(
+        f"<li><strong>{esc(name)}:</strong> {esc(desc)}</li>"
+        for name, desc in loc(AFFILIATE_TRAPS, lang)
+    )
+    return f"""<section class="panel" id="affiliate-programs">
+  <div class="section-head" style="margin-bottom:14px;">
+    <div>
+      <h2>{esc(ec["table_title"])}</h2>
+      <p class="section-sub">{esc(ec["table_sub"])}</p>
+    </div>
+    <div class="filter-pills" role="group" aria-label="Market filter">
+      <button type="button" class="filter-pill active" data-aff-filter="all">{esc(ec["filter_all"])}</button>
+      <button type="button" class="filter-pill" data-aff-filter="global">{esc(ec["filter_global"])}</button>
+      <button type="button" class="filter-pill" data-aff-filter="ru">{esc(ec["filter_ru"])}</button>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="compare-table" id="affiliate-table">
+      <thead><tr><th>{esc(ec["col_tool"])}</th><th>{esc(ec["col_comm"])}</th><th>{esc(ec["col_dur"])}</th><th>{esc(ec["col_net"])}</th><th>{esc(ec["col_action"])}</th></tr></thead>
+      <tbody>{"".join(rows)}</tbody>
+    </table>
+  </div>
+  <div class="verdict-box caution" style="margin-top:16px;">
+    <h4>{esc(ec["traps_title"])}</h4>
+    <ul class="features" style="margin:6px 0 0;">{traps}</ul>
+  </div>
+  <p class="disclosure-note">{esc(u["lbl_affiliate_note"])}</p>
+</section>"""
+
+
+def render_earn_home_section(lang: str, depth: int, snapshot: dict, prefix_lang: bool = False) -> str:
+    p = rel_prefix(depth)
+    ec = loc(EARN_HOME_COPY, lang)
+    u = UI[lang]
+    earn_hub = f"{p}{lang}/earn/index.html" if prefix_lang else "earn/index.html"
+    cards = []
+    # 2 new flagship recurring/system tracks first
+    for tr in EARN_EXTRA_TRACKS:
+        href = f"{p}{lang}/earn/{tr['slug']}/index.html" if prefix_lang else f"earn/{tr['slug']}/index.html"
+        cards.append(f"""<article class="card">
+  <div class="card-body">
+    <div class="meta-row"><span class="cat-tag">{esc(loc(tr["badge"], lang))}</span><span class="status-tag status-ok">NEW</span></div>
+    <h3><a href="{href}" style="color:var(--text);">{esc(loc(tr["title"], lang))}</a></h3>
+    <p class="card-desc">{esc(loc(tr["summary"], lang))}</p>
+    <div class="card-price">{esc(loc(tr["cost_line"], lang))}</div>
+  </div>
+  <div class="card-footer"><a class="btn btn-primary btn-sm" href="{href}">{esc(u["btn_open_wf"])}</a></div>
+</article>""")
+    # 4 existing proven tracks
+    for slug in ["ai-agents-automation", "faceless-short-video", "micro-web-services", "ecommerce-decks-copy"]:
+        legacy = snapshot["legacy_pages"][lang]["earn"].get(slug, {})
+        href = f"{p}{lang}/earn/{slug}/index.html" if prefix_lang else f"earn/{slug}/index.html"
+        cards.append(f"""<article class="card">
+  <div class="card-body">
+    <div class="meta-row"><span class="cat-tag">{esc(u["nav_earn"])}</span></div>
+    <h3><a href="{href}" style="color:var(--text);">{esc(legacy.get("title", slug))}</a></h3>
+    <p class="card-desc">{esc((legacy.get("description") or "")[:165])}</p>
+  </div>
+  <div class="card-footer"><a class="btn btn-secondary btn-sm" href="{href}">{esc(u["btn_review"])} →</a></div>
+</article>""")
+    return f"""<section class="section" id="earn">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow" style="margin-bottom:6px;">{esc(ec["eyebrow"])}</div>
+      <h2>{esc(ec["title"])}</h2>
+      <p class="section-sub">{esc(ec["sub"])}</p>
+    </div>
+    <div class="btn-row" style="margin-top:0;">
+      <a class="btn btn-primary btn-sm" href="{earn_hub}">{esc(ec["cta_all"])}</a>
+      <a class="btn btn-secondary btn-sm" href="{earn_hub}#affiliate-programs">{esc(ec["cta_aff"])}</a>
+    </div>
+  </div>
+  <div class="grid">{"".join(cards)}</div>
+</section>"""
+
+
+def build_extra_earn_page(tr: dict, lang: str, offers: dict, tools_by_slug: dict) -> str:
+    depth = 3
+    u = UI[lang]
+    steps_html = "".join(
+        f'<div class="step-card"><div class="step-num">0{i}</div><div><h3>{esc(st)}</h3><p style="margin:6px 0 0;color:var(--text-secondary);">{esc(sd)}</p></div></div>'
+        for i, (st, sd) in enumerate(loc(tr["steps"], lang), 1)
+    )
+    tool_cards = []
+    for slug in tr["related_tools"]:
+        t = tools_by_slug[slug]
+        offer_key = t["offer_ru"] if lang == "ru" else t["offer_global"]
+        go_url, _ = offer_href(offer_key, f"site_{lang}_earn_{tr['slug']}_{slug}", depth, offers)
+        tool_cards.append(f"""<article class="card">
+  <div class="card-body">
+    <div class="meta-row"><span class="cat-tag">{esc(loc(CATEGORIES[t["category"]], lang))}</span><span class="status-tag status-info">{esc(loc(t["price_badge"], lang))}</span></div>
+    <h3><a href="../../tools/{slug}/index.html" style="color:var(--text);">{esc(t["name"])}</a></h3>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-primary btn-sm" href="{go_url}" data-go-offer="{offer_key}" data-go-src="site_{lang}_earn_{tr['slug']}_{slug}" rel="nofollow sponsored">{esc(u["btn_visit"])}</a>
+    <a class="btn btn-secondary btn-sm" href="../../tools/{slug}/index.html">{esc(u["btn_review"])}</a>
+  </div>
+</article>""")
+    aff_block = render_affiliate_table(lang, depth, offers, tools_by_slug, prefix_lang=True) if tr["slug"] == "recurring-ai-affiliates" else ""
+    body = f"""<nav class="breadcrumbs"><a href="../../index.html">{esc(u["crumb_home"])}</a> <span>/</span> <a href="../index.html">{esc(u["nav_earn"])}</a> <span>/</span> <span>{esc(tr["slug"])}</span></nav>
+<section class="hero">
+  <div class="eyebrow">{esc(loc(tr["badge"], lang))}</div>
+  <h1>{esc(loc(tr["title"], lang))}</h1>
+  <p class="lead">{esc(loc(tr["summary"], lang))}</p>
+  <div class="card-price" style="display:inline-block;margin-top:14px;">{esc(loc(tr["cost_line"], lang))}</div>
+</section>
+<section class="section">
+  <h2>{esc("Пошаговый план" if lang == "ru" else "Step-by-Step Playbook")}</h2>
+  <div class="step-list">{steps_html}</div>
+</section>
+{aff_block}
+<section class="section">
+  <h2>{esc("Инструменты для этой модели" if lang == "ru" else "Recommended Stack for This Model")}</h2>
+  <div class="grid">{"".join(tool_cards)}</div>
+</section>
+<p class="disclosure-note">{esc(u["lbl_affiliate_note"])}</p>"""
+    return render_page(
+        lang=lang,
+        depth=depth,
+        page_rel=f"earn/{tr['slug']}/",
+        title=f"{loc(tr['title'], lang)} | AIKitBase",
+        description=loc(tr["summary"], lang)[:160],
+        body_html=body,
+        active_nav="earn",
+    )
+
+
 def render_hub_body(lang: str, depth: int, tools: list[dict], offers: dict, snapshot: dict, tools_by_slug: dict, is_root: bool = False) -> str:
     p = rel_prefix(depth)
     u = UI[lang]
@@ -557,6 +715,7 @@ def render_hub_body(lang: str, depth: int, tools: list[dict], offers: dict, snap
   </div>
   <div class="grid-2">{render_wf_cards(lang, depth, prefix_lang=prefix_lang)}</div>
 </section>
+{render_earn_home_section(lang, depth, snapshot, prefix_lang=prefix_lang)}
 <section class="section" id="comparisons">
   <div class="section-head">
     <div><h2>{esc(u['sec_vs_title'])}</h2><p class="section-sub">{esc(u['sec_vs_sub'])}</p></div>
@@ -997,6 +1156,22 @@ def build_app_js(offers: dict, earn_by_lang: dict, tools_by_slug: dict) -> str:
     }});
   }}
 
+  // 3b. Recurring Affiliate Table Market Filter
+  const affTable = document.getElementById("affiliate-table");
+  if (affTable) {{
+    document.querySelectorAll("[data-aff-filter]").forEach(function (pill) {{
+      pill.addEventListener("click", function () {{
+        const mode = pill.getAttribute("data-aff-filter") || "all";
+        document.querySelectorAll("[data-aff-filter]").forEach(function (x) {{ x.classList.remove("active"); }});
+        pill.classList.add("active");
+        affTable.querySelectorAll(".aff-row").forEach(function (row) {{
+          const m = row.getAttribute("data-aff-market");
+          row.style.display = (mode === "all" || m === mode) ? "" : "none";
+        }});
+      }});
+    }});
+  }}
+
   // 4. Interactive Earn with AI Track Selector
   const earnBox = document.getElementById("earn-finder-box");
   if (earnBox) {{
@@ -1196,19 +1371,33 @@ def main() -> None:
                     page_rel = f"{section}/{key}/"
                     out_path = ROOT / lang / section / key / "index.html"
                 include_digest = section != "legal" or lang != "ru"
+                body_content = data["main_html"]
+                if section == "earn" and key == "__index__":
+                    ec = loc(EARN_HOME_COPY, lang)
+                    extra_cards = "".join(
+                        f'<article class="card"><div class="card-body"><div class="meta-row"><span class="cat-tag">{esc(loc(tr["badge"], lang))}</span><span class="status-tag status-ok">NEW</span></div><h3><a href="{tr["slug"]}/index.html" style="color:var(--text);">{esc(loc(tr["title"], lang))}</a></h3><p class="card-desc">{esc(loc(tr["summary"], lang))}</p><div class="card-price">{esc(loc(tr["cost_line"], lang))}</div></div><div class="card-footer"><a class="btn btn-primary btn-sm" href="{tr["slug"]}/index.html">{esc(u["btn_open_wf"])}</a></div></article>'
+                        for tr in EARN_EXTRA_TRACKS
+                    )
+                    extra_section = f'<section class="section" id="new-models"><h2>{esc(ec["title"])}</h2><div class="grid-2">{extra_cards}</div></section>'
+                    aff_tbl = render_affiliate_table(lang, depth, offers, tools_by_slug, prefix_lang=True)
+                    body_content = body_content + "\n" + extra_section + "\n" + aff_tbl
                 write_file(
                     out_path,
                     render_page(
                         lang=lang, depth=depth, page_rel=page_rel,
                         title=data["title"] or f"AIKitBase — {section.title()}",
                         description=data["description"][:160],
-                        body_html=data["main_html"],
+                        body_html=body_content,
                         active_nav=section if section != "legal" else "",
                         ld_json_list=data.get("ld_json", []),
                         include_digest=include_digest,
                     ),
                 )
                 lang_urls.append(f"{SITE_BASE}/{lang}/{page_rel}")
+        # 2 brand-new flagship Earn with AI tracks (recurring affiliates + automated SEO directories)
+        for tr in EARN_EXTRA_TRACKS:
+            write_file(ROOT / lang / "earn" / tr["slug"] / "index.html", build_extra_earn_page(tr, lang, offers, tools_by_slug))
+            lang_urls.append(f"{SITE_BASE}/{lang}/earn/{tr['slug']}/")
 
         # Per-language sitemap
         sm_entries = "\n".join(f"  <url><loc>{u_str}</loc><lastmod>{TODAY}</lastmod></url>" for u_str in lang_urls)
