@@ -5,29 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="p:domain_verify" content="1b60dd43ab403600545c07c3feda8d33"/>
   <meta name="mitgo-verification" content="b8cf6032-2546-4f8e-b727-ef3dcaa016a6" />
-  <title>Les coulisses d&#x27;une automatisation éditoriale qui tient dans la durée</title>
-  <meta name="description" content="Beaucoup présentent l&#x27;automatisation comme un bouton magique sans surveillance. Dans la réalité, on suit l&#x27;ordre inverse : partir de signaux de demande concrets, dédupliquer, vérifier les faits à la main avant publication, puis suivre chaque clic via SubID.">
+  <title>Les coulisses d&amp;#x27;une automatisation éditoriale qui tient dans la durée</title>
+  <meta name="description" content="Beaucoup présentent l&amp;#x27;automatisation comme un bouton magique sans surveillance. Dans la réalité, on suit l&amp;#x27;ordre inverse : partir de signaux de demand">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
   <link rel="canonical" href="https://aikitbase.com/fr/guides/automation-workflows/">
-  <link rel="alternate" hreflang="ru" href="https://aikitbase.com/ru/guides/automation-workflows/"><link rel="alternate" hreflang="en" href="https://aikitbase.com/en/guides/automation-workflows/"><link rel="alternate" hreflang="de" href="https://aikitbase.com/de/guides/automation-workflows/"><link rel="alternate" hreflang="es" href="https://aikitbase.com/es/guides/automation-workflows/"><link rel="alternate" hreflang="fr" href="https://aikitbase.com/fr/guides/automation-workflows/"><link rel="alternate" hreflang="pt" href="https://aikitbase.com/pt/guides/automation-workflows/"><link rel="alternate" hreflang="x-default" href="https://aikitbase.com/en/guides/automation-workflows/">
+  <link rel="alternate" hreflang="en" href="https://aikitbase.com/en/guides/automation-workflows/">
+  <link rel="alternate" hreflang="ru" href="https://aikitbase.com/ru/guides/automation-workflows/">
+  <link rel="alternate" hreflang="de" href="https://aikitbase.com/de/guides/automation-workflows/">
+  <link rel="alternate" hreflang="es" href="https://aikitbase.com/es/guides/automation-workflows/">
+  <link rel="alternate" hreflang="fr" href="https://aikitbase.com/fr/guides/automation-workflows/">
+  <link rel="alternate" hreflang="pt" href="https://aikitbase.com/pt/guides/automation-workflows/">
+  <link rel="alternate" hreflang="x-default" href="https://aikitbase.com/en/guides/automation-workflows/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../../assets/style.css">
-  
+
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="../../../index.html">Mastermind <span>AI Hub</span></a>
-      <nav class="main-nav">
-        <a href="../../../fr/index.html">Catalogue</a>
-        <a href="../../../fr/earn/index.html">Gagner avec l&#x27;IA</a>
-        <a href="../../../fr/index.html#comparisons">Comparatifs</a>
-        <a href="../../../fr/index.html#guides">Guides</a>
-        <a href="../../../fr/legal/privacy/index.html">Confidentialité</a>
-      </nav>
-      <div class="lang-switch"><a class="lang-pill" href="../../../ru/guides/automation-workflows/index.html">RU</a><a class="lang-pill" href="../../../en/guides/automation-workflows/index.html">EN</a><a class="lang-pill" href="../../../de/guides/automation-workflows/index.html">DE</a><a class="lang-pill" href="../../../es/guides/automation-workflows/index.html">ES</a><a class="lang-pill active" href="../../../fr/guides/automation-workflows/index.html">FR</a><a class="lang-pill" href="../../../pt/guides/automation-workflows/index.html">PT</a></div>
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">AK</span>
+        <span>AIKit<span class="brand-accent">Base</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary"><a href="../../../fr/index.html#catalog">Outils</a><a href="../../../fr/workflows/index.html">Workflows</a><a href="../../../fr/index.html#comparisons">Comparer</a><a href="../../../fr/alternatives/index.html">Alternatives</a><a href="../../../fr/index.html#guides" class="active">Guides</a><a href="../../../fr/earn/index.html">Modèles</a></nav>
+      <div class="lang-switch" aria-label="Language"><a class="lang-pill" href="../../../en/guides/automation-workflows/index.html">EN</a><a class="lang-pill" href="../../../ru/guides/automation-workflows/index.html">RU</a><a class="lang-pill" href="../../../de/guides/automation-workflows/index.html">DE</a><a class="lang-pill" href="../../../es/guides/automation-workflows/index.html">ES</a><a class="lang-pill active" href="../../../fr/guides/automation-workflows/index.html">FR</a><a class="lang-pill" href="../../../pt/guides/automation-workflows/index.html">PT</a></div>
     </div>
   </header>
   <main class="wrap">
-    
 <section class="hero">
   <span class="badge">Guides</span>
   <h1>Les coulisses d&#x27;une automatisation éditoriale qui tient dans la durée</h1>
@@ -44,32 +50,54 @@
 <section class="panel">
   <a class="btn btn-primary" href="../../../go/global_make_ai?src=site_fr_guide_automation-workflows" data-go-offer="global_make_ai" data-go-src="site_fr_guide_automation-workflows" rel="nofollow sponsored">Accéder au site officiel →</a>
 </section>
-
-    
 <section class="panel" aria-label="Email Digest">
-  <h3>Notes de terrain hebdomadaires (Double Opt-In)</h3>
-  <p class="lead">Si vous voulez suivre les vrais changements de tarifs et les retours d&#x27;expérience sans bruit, confirmez votre e-mail une fois.</p>
-  <form id="doi-subscribe-form" action="/api/subscribe" method="post" data-lang="fr" data-ok-msg="Lien de confirmation prêt ! Vérifiez votre boîte mail.">
+  <h3>Notes IA hebdomadaires (Double Opt-In)</h3>
+  <p class="lead">Mises à jour tarifaires et workflows testés, sans spam.</p>
+  <form id="doi-subscribe-form" action="/api/subscribe" method="post" data-lang="fr" data-ok-msg="Lien de confirmation prêt !">
     <div class="form-row">
-      <input class="input" type="email" name="email" required placeholder="vous@entreprise.fr" aria-label="Email">
-      <button class="btn btn-primary" type="submit">Recevoir le lien</button>
+      <input class="input" type="email" name="email" required placeholder="you@company.com" aria-label="Email">
+      <button class="btn btn-primary" type="submit">Envoyer la confirmation</button>
     </div>
-    <label style="display:block; margin-top:10px; font-size:0.84rem; color:var(--muted);">
-      <input type="checkbox" required> J&#x27;accepte l&#x27;inscription Double Opt-In conforme au RGPD (désinscription en 1 clic).
+    <label style="display:block; margin-top:10px; font-size:0.84rem; color:var(--text-muted);">
+      <input type="checkbox" required> J&#x27;accepte le digest hebdomadaire (RGPD Double Opt-In).
     </label>
     <p id="doi-status" style="margin:10px 0 0; color:var(--ok); font-weight:600;"></p>
   </form>
 </section>
-
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>Annuaire Indépendant d&#x27;Outils IA • Faits vérifiés, zéro poudre aux yeux.</p>
-      <p>
-        <a href="../../../fr/legal/privacy/index.html">Confidentialité</a> ·
-        <a href="../../../fr/legal/disclosure/index.html">Affiliation</a> ·
-        <a href="../../../fr/legal/cookies/index.html">Cookies</a>
-      </p>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom:10px;">
+            <span class="brand-mark">AK</span>
+            <span>AIKit<span class="brand-accent">Base</span></span>
+          </div>
+          <p style="margin:0; max-width:44ch;">Répertoire indépendant IA &amp; SaaS. Sans exagération.</p>
+          <p class="disclosure-note">Transparence : certains liens /go/ ou /out/ sont affiliés sans surcoût.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="../../../fr/index.html#catalog">Outils</a></li>
+            <li><a href="../../../fr/workflows/index.html">Workflows</a></li>
+            <li><a href="../../../fr/alternatives/index.html">Alternatives</a></li>
+            <li><a href="../../../fr/earn/index.html">Modèles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Mentions</h4>
+          <ul class="footer-links">
+            <li><a href="../../../fr/legal/privacy/index.html">Confidentialité</a></li>
+            <li><a href="../../../fr/legal/disclosure/index.html">Transparence</a></li>
+            <li><a href="../../../fr/legal/cookies/index.html">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AIKitBase • Vérifié: 2026-12-28</span>
+        <span><a href="../../../en/index.html">EN</a> · <a href="../../../ru/index.html">RU</a> · <a href="../../../de/index.html">DE</a> · <a href="../../../es/index.html">ES</a> · <a href="../../../fr/index.html">FR</a> · <a href="../../../pt/index.html">PT</a></span>
+      </div>
     </div>
   </footer>
   <script src="../../../assets/app.js" defer></script>

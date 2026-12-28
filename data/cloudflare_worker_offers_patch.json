@@ -1,0 +1,74 @@
+{
+  "global_submagic_ai": {
+    "label": "Submagic — AI Short Video Captions & Editing",
+    "target_url": "https://www.submagic.co/",
+    "fallback_url": "https://aikitbase.com/en/tools/submagic/",
+    "subid_key": "via",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_synthesia_ai": {
+    "label": "Synthesia — Business AI Video & Avatars",
+    "target_url": "https://www.synthesia.io/",
+    "fallback_url": "https://aikitbase.com/en/tools/synthesia/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_n8n_ai": {
+    "label": "n8n — AI Workflow & Agent Automation",
+    "target_url": "https://n8n.io/",
+    "fallback_url": "https://aikitbase.com/en/tools/n8n/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_getresponse_ai": {
+    "label": "GetResponse — AI Email Marketing & Funnels",
+    "target_url": "https://www.getresponse.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/getresponse/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_beehiiv_ai": {
+    "label": "beehiiv — Creator Newsletter & Monetization",
+    "target_url": "https://www.beehiiv.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/beehiiv/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_manychat_ai": {
+    "label": "Manychat — Instagram/TikTok DM Automation",
+    "target_url": "https://manychat.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/manychat/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_customgpt_ai": {
+    "label": "CustomGPT.ai — B2B AI Support Agents",
+    "target_url": "https://customgpt.ai/",
+    "fallback_url": "https://aikitbase.com/en/tools/customgpt/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_timeweb_cloud": {
+    "label": "Timeweb Cloud — VDS/VPS под n8n и AI-ботов (РФ)",
+    "target_url": "https://timeweb.cloud/",
+    "fallback_url": "https://aikitbase.com/ru/tools/timeweb-cloud/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_bothelp_ru": {
+    "label": "BotHelp — Чат-боты и автоворонки для Telegram и ВК",
+    "target_url": "https://bothelp.io/ru",
+    "fallback_url": "https://aikitbase.com/ru/tools/bothelp/",
+    "subid_key": "utm_content",
+    "erid": "",
+    "health_status": "ok"
+  }
+}

@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /go/
+Disallow: /out/
 
 Sitemap: https://aikitbase.com/sitemap.xml

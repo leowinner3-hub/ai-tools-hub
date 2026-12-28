@@ -1,38 +1,241 @@
 {
-  "ru_cursor_hub": {
-    "label": "Официальный сайт Cursor (cursor.com, оплата в USD)",
-    "target_url": "https://www.cursor.com/",
-    "fallback_url": "https://aikitbase.com/ru/tools/cursor-ai/",
+  "global_submagic_ai": {
+    "label": "Submagic — AI Short Video Captions & Editing",
+    "gateway": "out",
+    "target_url": "https://www.submagic.co/",
+    "fallback_url": "https://aikitbase.com/en/tools/submagic/",
+    "subid_key": "via",
+    "affiliate_program_url": "https://www.submagic.co/affiliate",
+    "commission": "30% lifetime recurring",
+    "network": "FirstPromoter",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_synthesia_ai": {
+    "label": "Synthesia — Business AI Video & Avatars",
+    "gateway": "out",
+    "target_url": "https://www.synthesia.io/",
+    "fallback_url": "https://aikitbase.com/en/tools/synthesia/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://www.synthesia.io/",
+    "commission": "25% recurring (12 mo, Starter/Creator)",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_n8n_ai": {
+    "label": "n8n — AI Workflow & Agent Automation",
+    "gateway": "out",
+    "target_url": "https://n8n.io/",
+    "fallback_url": "https://aikitbase.com/en/tools/n8n/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://n8n.io/",
+    "commission": "30% recurring (12 mo)",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_getresponse_ai": {
+    "label": "GetResponse — AI Email Marketing & Funnels",
+    "gateway": "out",
+    "target_url": "https://www.getresponse.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/getresponse/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://www.getresponse.com/affiliate-programs",
+    "commission": "40-60% recurring (12 mo)",
+    "network": "PartnerStack",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_beehiiv_ai": {
+    "label": "beehiiv — Creator Newsletter & Monetization",
+    "gateway": "out",
+    "target_url": "https://www.beehiiv.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/beehiiv/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://www.beehiiv.com/partners",
+    "commission": "up to 50-60% recurring (12 mo)",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_manychat_ai": {
+    "label": "Manychat — Instagram/TikTok DM Automation",
+    "gateway": "out",
+    "target_url": "https://manychat.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/manychat/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://manychat.com/",
+    "commission": "30-50% recurring (12 mo)",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_customgpt_ai": {
+    "label": "CustomGPT.ai — B2B AI Support Agents",
+    "gateway": "out",
+    "target_url": "https://customgpt.ai/",
+    "fallback_url": "https://aikitbase.com/en/tools/customgpt/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://customgpt.ai/partners/",
+    "commission": "15-20% recurring (24 mo)",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "ru_timeweb_cloud": {
+    "label": "Timeweb Cloud — VDS/VPS под n8n и AI-ботов (РФ)",
+    "gateway": "out",
+    "target_url": "https://timeweb.cloud/",
+    "fallback_url": "https://aikitbase.com/ru/tools/timeweb-cloud/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://timeweb.cloud/partners",
+    "commission": "up to 40% hosting / 20% VDS lifetime",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "ru_bothelp_ru": {
+    "label": "BotHelp — Чат-боты и автоворонки для Telegram и ВК",
+    "gateway": "out",
+    "target_url": "https://bothelp.io/ru",
+    "fallback_url": "https://aikitbase.com/ru/tools/bothelp/",
+    "subid_key": "utm_content",
+    "affiliate_program_url": "https://bothelp.io/ru/partners",
+    "commission": "up to 35% recurring",
+    "network": "Direct",
+    "erid": "",
+    "health_status": "ok",
+    "status": "pending_owner_affiliate_link"
+  },
+  "global_elevenlabs_ai": {
+    "label": "ElevenLabs Affiliate Program",
+    "gateway": "go",
+    "target_url": "https://elevenlabs.io/",
+    "fallback_url": "https://aikitbase.com/en/tools/elevenlabs-voice/",
+    "subid_key": "subId1",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_elevenlabs_hub": {
+    "label": "ElevenLabs (оплата в USD)",
+    "gateway": "go",
+    "target_url": "https://elevenlabs.io/",
+    "fallback_url": "https://aikitbase.com/ru/tools/elevenlabs-voice/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
   },
   "global_cursor_ai": {
     "label": "Cursor AI Pro Partner",
+    "gateway": "go",
     "target_url": "https://www.cursor.com/?via=mastermind",
     "fallback_url": "https://aikitbase.com/en/tools/cursor-ai/",
     "subid_key": "fp_sid",
     "erid": "",
     "health_status": "ok"
   },
-  "ru_claude_hub": {
-    "label": "Агрегатор GoGPT (gogpt.ru — доступ к моделям Claude и ИИ в РФ)",
+  "ru_cursor_hub": {
+    "label": "Cursor (оплата в USD)",
+    "gateway": "go",
+    "target_url": "https://www.cursor.com/",
+    "fallback_url": "https://aikitbase.com/ru/tools/cursor-ai/",
+    "subid_key": "subid1",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_make_ai": {
+    "label": "Make.com AI Automation Partner",
+    "gateway": "go",
+    "target_url": "https://www.make.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/make-automation/",
+    "subid_key": "subid1",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_make_hub": {
+    "label": "Make (оплата в USD)",
+    "gateway": "go",
+    "target_url": "https://www.make.com/",
+    "fallback_url": "https://aikitbase.com/ru/tools/make-automation/",
+    "subid_key": "subid1",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_gamma_ai": {
+    "label": "Gamma App Affiliate",
+    "gateway": "go",
+    "target_url": "https://gamma.app/",
+    "fallback_url": "https://aikitbase.com/en/tools/gamma-slides/",
+    "subid_key": "fp_sid",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_gamma_hub": {
+    "label": "Gamma (оплата в USD)",
+    "gateway": "go",
+    "target_url": "https://gamma.app/",
+    "fallback_url": "https://aikitbase.com/ru/tools/gamma-slides/",
+    "subid_key": "subid1",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "global_jasper_ai": {
+    "label": "Jasper / Copywriting AI Partner",
+    "gateway": "go",
+    "target_url": "https://www.jasper.ai/",
+    "fallback_url": "https://aikitbase.com/en/tools/jasper-copy/",
+    "subid_key": "fp_sid",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_jasper_hub": {
+    "label": "GoGPT — текстовые ИИ-модели в РФ",
+    "gateway": "go",
     "target_url": "https://chat.gogpt.ru/",
     "fallback_url": "https://gogpt.ru/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
   },
+  "global_heygen_ai": {
+    "label": "HeyGen Creator Partner (Tier-2)",
+    "gateway": "go",
+    "target_url": "https://www.heygen.com/",
+    "fallback_url": "https://aikitbase.com/en/tools/heygen-avatars/",
+    "subid_key": "fp_sid",
+    "erid": "",
+    "health_status": "ok"
+  },
+  "ru_heygen_hub": {
+    "label": "HeyGen (оплата в USD)",
+    "gateway": "go",
+    "target_url": "https://www.heygen.com/",
+    "fallback_url": "https://aikitbase.com/ru/tools/heygen-avatars/",
+    "subid_key": "subid1",
+    "erid": "",
+    "health_status": "ok"
+  },
   "global_claude_ai": {
-    "label": "AI Workspace Suite Global",
+    "label": "Claude AI Workspace",
+    "gateway": "go",
     "target_url": "https://claude.ai/",
     "fallback_url": "https://aikitbase.com/en/tools/claude-workspace/",
     "subid_key": "subId1",
     "erid": "",
     "health_status": "ok"
   },
-  "ru_perplexity_hub": {
-    "label": "Агрегатор GoGPT (gogpt.ru — мульти-чат ИИ с оплатой в РФ)",
+  "ru_claude_hub": {
+    "label": "GoGPT — доступ к Claude в РФ",
+    "gateway": "go",
     "target_url": "https://chat.gogpt.ru/",
     "fallback_url": "https://gogpt.ru/",
     "subid_key": "subid1",
@@ -40,63 +243,17 @@
     "health_status": "ok"
   },
   "global_perplexity_ai": {
-    "label": "Perplexity AI Pro Partner",
+    "label": "Perplexity AI",
+    "gateway": "go",
     "target_url": "https://www.perplexity.ai/",
     "fallback_url": "https://aikitbase.com/en/tools/perplexity-research/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
   },
-  "ru_gamma_hub": {
-    "label": "Официальный сайт Gamma (gamma.app, оплата в USD)",
-    "target_url": "https://gamma.app/",
-    "fallback_url": "https://aikitbase.com/ru/tools/gamma-slides/",
-    "subid_key": "subid1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "global_gamma_ai": {
-    "label": "Gamma App Affiliate",
-    "target_url": "https://gamma.app/",
-    "fallback_url": "https://aikitbase.com/en/tools/gamma-slides/",
-    "subid_key": "fp_sid",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "ru_elevenlabs_hub": {
-    "label": "Официальный сайт ElevenLabs (elevenlabs.io, оплата в USD)",
-    "target_url": "https://elevenlabs.io/",
-    "fallback_url": "https://aikitbase.com/ru/tools/elevenlabs-voice/",
-    "subid_key": "subid1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "global_elevenlabs_ai": {
-    "label": "ElevenLabs Affiliate Program",
-    "target_url": "https://elevenlabs.io/",
-    "fallback_url": "https://aikitbase.com/en/tools/elevenlabs-voice/",
-    "subid_key": "subId1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "ru_heygen_hub": {
-    "label": "Официальный сайт HeyGen (heygen.com, оплата в USD)",
-    "target_url": "https://www.heygen.com/",
-    "fallback_url": "https://aikitbase.com/ru/tools/heygen-avatars/",
-    "subid_key": "subid1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "global_heygen_ai": {
-    "label": "HeyGen Creator Partner",
-    "target_url": "https://www.heygen.com/",
-    "fallback_url": "https://aikitbase.com/en/tools/heygen-avatars/",
-    "subid_key": "fp_sid",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "ru_midjourney_hub": {
-    "label": "Агрегатор GoGPT (gogpt.ru — генерация Midjourney и Flux в РФ)",
+  "ru_perplexity_hub": {
+    "label": "GoGPT — мульти-чат ИИ в РФ",
+    "gateway": "go",
     "target_url": "https://chat.gogpt.ru/",
     "fallback_url": "https://gogpt.ru/",
     "subid_key": "subid1",
@@ -104,79 +261,44 @@
     "health_status": "ok"
   },
   "global_midjourney_ai": {
-    "label": "Flux & Creative Cloud AI",
+    "label": "Midjourney Official",
+    "gateway": "go",
     "target_url": "https://www.midjourney.com/",
     "fallback_url": "https://aikitbase.com/en/tools/midjourney-flux/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
   },
-  "ru_notion_hub": {
-    "label": "Официальный сайт Notion (notion.so, ограничения для РФ)",
-    "target_url": "https://www.notion.so/",
-    "fallback_url": "https://aikitbase.com/ru/tools/notion-ai-brain/",
-    "subid_key": "subid1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "global_notion_ai": {
-    "label": "Notion AI Affiliate",
-    "target_url": "https://www.notion.so/",
-    "fallback_url": "https://aikitbase.com/en/tools/notion-ai-brain/",
-    "subid_key": "subId1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "ru_jasper_hub": {
-    "label": "Агрегатор GoGPT (gogpt.ru — текстовые ИИ-модели с оплатой в РФ)",
+  "ru_midjourney_hub": {
+    "label": "GoGPT — генерация изображений в РФ",
+    "gateway": "go",
     "target_url": "https://chat.gogpt.ru/",
     "fallback_url": "https://gogpt.ru/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
   },
-  "global_jasper_ai": {
-    "label": "Jasper / Copywriting AI Partner",
-    "target_url": "https://www.jasper.ai/",
-    "fallback_url": "https://aikitbase.com/en/tools/jasper-copy/",
-    "subid_key": "fp_sid",
+  "global_notion_ai": {
+    "label": "Notion AI",
+    "gateway": "go",
+    "target_url": "https://www.notion.so/",
+    "fallback_url": "https://aikitbase.com/en/tools/notion-ai-brain/",
+    "subid_key": "subId1",
     "erid": "",
     "health_status": "ok"
   },
-  "ru_make_hub": {
-    "label": "Официальный сайт Make (make.com, оплата в USD)",
-    "target_url": "https://www.make.com/",
-    "fallback_url": "https://aikitbase.com/ru/tools/make-automation/",
+  "ru_notion_hub": {
+    "label": "Notion (ограничения для РФ)",
+    "gateway": "go",
+    "target_url": "https://www.notion.so/",
+    "fallback_url": "https://aikitbase.com/ru/tools/notion-ai-brain/",
     "subid_key": "subid1",
     "erid": "",
     "health_status": "ok"
-  },
-  "global_make_ai": {
-    "label": "Make.com AI Automation Partner",
-    "target_url": "https://www.make.com/",
-    "fallback_url": "https://aikitbase.com/en/tools/make-automation/",
-    "subid_key": "subid1",
-    "erid": "",
-    "health_status": "ok"
-  },
-  "test_ru_erid_offer": {
-    "label": "Deterministic SubID + ERID Gateway Verification Slot",
-    "target_url": "https://partner.ru-ai-gateway.example/offer/cursor-pack?ref=mm_ru_01",
-    "fallback_url": "https://partner.ru-ai-backup.example/catalog?utm_source=fallback",
-    "subid_key": "subid1",
-    "erid": "2VtzqvDemoRu01",
-    "health_status": "ok"
-  },
-  "test_broken_offer": {
-    "label": "Deterministic Watchdog Fallback Verification Slot",
-    "target_url": "https://broken-endpoint.example/404",
-    "fallback_url": "https://healthy-backup.example/offer?plan=safe",
-    "subid_key": "fp_sid",
-    "erid": "",
-    "health_status": "down"
   },
   "ru_gogpt_site": {
     "label": "GoGPT — все нейросети на русском (МИР / СБП)",
+    "gateway": "go",
     "target_url": "https://gogpt.ru/",
     "fallback_url": "https://chat.gogpt.ru/",
     "subid_key": "subid1",
@@ -185,6 +307,7 @@
   },
   "ru_gogpt_tg": {
     "label": "GoGPT в Telegram — нейросети в боте",
+    "gateway": "go",
     "target_url": "https://t.me/GoGptRuBot",
     "fallback_url": "https://chat.gogpt.ru/",
     "subid_key": "subid1",
